@@ -1,16 +1,39 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**pedrohteixeiraa/pedrohteixeiraa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Prazer, sou o Pedro Henrique.
 
-Here are some ideas to get you started:
+🎓 Estudante do 3º ano do Ensino Médio Técnico em Informática no COTEMIG.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente estou construindo minha carreira em Tecnologia da Informação, com foco em Suporte Técnico, Infraestrutura e Redes de Computadores.
+
+## 💻 Tecnologias e Ferramentas
+
+- Python
+- C#
+- HTML
+- CSS
+- JavaScript
+- SQL
+- Git
+- GitHub
+- Windows
+- Linux
+
+## 📚 Atualmente estudando
+
+- Redes de Computadores
+- Infraestrutura de TI
+- Suporte Técnico
+- Banco de Dados
+- Sistemas Operacionais
+
+## 🎯 Objetivos
+
+- Concluir meu estágio obrigatório.
+- Desenvolver experiência prática em TI.
+- Evoluir constantemente por meio de projetos e estudos.
+
+## 📫 Contato
+
+- 💼 LinkedIn: https://linkedin.com/in/pedrohenriqueteixeirap
+- 📧 E-mail: pedroteixeirapimenta03@gmail.com
